@@ -1,0 +1,6 @@
+{
+  "name": "SmartLedger",
+  "description": "SmartLedger - Personal Finance & Business Ledger Manager app for parties, expenses, banks, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
